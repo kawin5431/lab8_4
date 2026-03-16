@@ -1,0 +1,9 @@
+assembler
+test_registers
+test_parser
+test_instr_table
+test_symbols
+test_encode
+*.o
+.DS_Store
+
